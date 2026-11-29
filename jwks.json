@@ -7,6 +7,14 @@
       "kid": "pb-sandbox-2026-11-24",
       "n": "smvOagqws1tXIPnVLnJ9pqRLfvU_IYvcl9O0RYG6v92lzJwCJV-GCQfanbdFTzeb1ia0lYYS8tEWIM57dAGpwSNrrxdWvH3lJxgmqbCKa4Xm-fQOLjYen0YDj6BF7sXa7fe5SdymHIDgGYyp3iB99dWHVMMLcRrCQ8eRooN64H8ik27QtS2YKgFzCY3hC5zkoMh43GTKIhbxBtwGAMoF2eT3suKjGCgufRU7MNunY4kgS8ibQ426dVgu8QhSpCd0Tz39EJ0BMyz9bQEUVTJebt2u3tlM8z360fcfmYVAwXMPRJy0Xf-v7_JMOITkNN45jsYeZZEpfnntIOFKHUNWCzlZ5ExyMse-1tIXb6Le9yNtup0i9yEeAzpZJh8WyOGsp7meK9PPGEmIAXkfK25u-YnX7KllZUhsqlPRDFftk_M6kHgZme6F9d1jvFu2HoNCpgA4ZL34G0niLRslNUnD_UzAFBEDOKvX1h6KC6sIDTID8E57591xsFNtE1PQyTcX",
       "e": "AQAB"
+    },
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "pb-prod-2026-11-29",
+      "n": "zQpXNuYCsyKi0GfM3uaOyZRoK2-Gh-_CYBZJSX62KLH0dXypIUjEvUVYQmvYrMFDydyi-vz41_dEX6xNWr2eosBIy1Mq2v4qLTr81J60huLDXcl7rbdFNdbrTR-M4U1QwDvdm9z9ZGuvcSIf5HU1cTyxRgWcPyJaammgsEPejfLw-GWluTGuFkG6R719wK5QlSJ36168uJYqsr7SWukl-TmXXr67GDd-VwHISGnP6ha8XCoAtOGbknU-uHGAwTgwX10aT-hMLntj42SQqhzKOFsdn2vSzNtT99co5_66a9y_2Hee1gFXlmH0AhNJTrqW1uC5OecxWV22xc3S1QeY99-yEwdWu-SkjXdK_RL1Z6_LQcwGXUTBlpGOLs3BG4qW_co2Wv_-O0UAstyG-KEQ7crwDlpvqPmqUgxCjJR8xPC4bmXBOxXfJxoOsPnXjh-gP0nOO9fCrAgK8UaHr2ctJp-wKYhx4j_4mwGZfHUoQ8DRsjiUd91t107yk-lmB1fZ",
+      "e": "AQAB"
     }
   ]
 }
